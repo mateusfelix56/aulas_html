@@ -32,7 +32,7 @@ section#flex > article#reverso{
     flex-flow: row wrap-reverse;
 }
 section#flex > article > div.text{
-    flex: 1 1 450px;
+    flex: 1 1 350px;
 }
 section#flex > article > div.media{
     flex: 1 1 350px;
