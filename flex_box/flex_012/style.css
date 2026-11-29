@@ -27,6 +27,7 @@ section#flex > article{
 }
 section#flex > article#normal{
     flex-flow: row wrap;
+
 }
 section#flex > article#reverso{
     flex-flow: row wrap-reverse;
@@ -36,12 +37,8 @@ section#flex > article > div.text{
 }
 section#flex > article > div.media{
     flex: 1 1 350px;
-    
+    text-align: center;
 }
 div.media > iframe{
     width: 90%;
-}
-div > iframe, img{
-    display: block;
-    margin: auto;
 }
