@@ -1,0 +1,38 @@
+@charset "UFT-8";
+
+.container{
+    display: grid;
+    grid-template: repeat(3, 150px) / repeat(5, 1fr);
+    grid-auto-flow: column;
+    gap: 10px;
+}
+.caixa1{
+    grid-area: 1 / 1 / span 1 / -1; /* 1º row-start / 2º column-start / 3º row-end / 4º column-end */
+    border: solid 2px red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.caixa2{
+    grid-row: 2 / span 2; /* 1º row-start / 2º row-end */
+    grid-column: 1 / span 1; /* 1º column-start / 2º column-end */
+    border: solid 2px red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.caixa3{
+    grid-area: 2 / 2 / span 2 / span 3; /* 1º row-start / 2º column-start / 3º row-end / 4º column-end */
+    border: solid 2px red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.caixa4{
+    grid-row: 2 / span 2; /* 1º row-start / 2º row-end */
+    grid-column: 5 / span 1; /* 1º column-start / 2º column-end */
+    border: solid 2px red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
