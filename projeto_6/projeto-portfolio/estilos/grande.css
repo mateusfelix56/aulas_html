@@ -1,37 +1,43 @@
-@charset "UFT_8";
+@charset "UTF-8";
 
+/* MAIN */
 main{
-    grid-template: auto / 10px 300px 1fr 10px;
+    grid-template-columns: 20px 350px 1fr 20px;
+    max-width: 1500px;
+}
+main section{
+    grid-column: 3/4;
 }
 main section#perfil{
-    grid-area: 1 / 2 / 2 / 3;
-    margin-right: 10px;
+    grid-column: 2/3;
+    grid-row: 1/3;
+    margin-right: 20px;
     position: sticky;
-    height: fit-content;
-    top: 63px;
-}
-main #video, #skill, #formacao, #projetos{
-    grid-column: 3 / 4;
-}
-main #video iframe{
-    height: 400px;
-}
-section#skill{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    top: 74px;
 }
 
-section#skill h1{
-    grid-column: 1 / 3;
+/* SKILLS */
+section#skills{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px;
 }
-section#projetos article div.informacao{
-    width: calc(80% - 10px);
-    
+section#skills div#hard-skills{
+    grid-column: 1/2;
 }
-main section#projetos img{
-    width: 20%;
-    max-height: 200px;
-    margin-left: 10px;
-    
+section#skills div#soft-skills{
+    grid-column: 2/3;
+}
+/* PROJETOS */
+
+section#projetos article{
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    gap: 8px;   
+}
+section#projetos article div.texto{
+    width: 70%;
+}
+section#projetos article div.imagem{
+    width: 30%;
 }

@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+/* MAIN */
+main{
+    grid-template-columns: 20px 1fr 1fr 20px;
+}
+main section#perfil{
+    grid-column: 2/3;
+    
+    margin-right: 20px;
+}
+main section#apresentacao{
+    grid-column: 3/4;
+}
+main section{
+    grid-column: 2/-2;
+}
+
+/* SKILLS */
+section#skills{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+section#skills div#hard-skills{
+    grid-column: 1/2;
+}
+section#skills div#soft-skills{
+    grid-column: 2/3;
+}
+/* PROJETOS */
+
+section#projetos article{
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    gap: 8px;
+    
+}
+section#projetos article div.texto{
+    width: 70%;
+}
+section#projetos article div.imagem{
+    width: 30%;
+}
+

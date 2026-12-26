@@ -1,250 +1,154 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portifólio</title>
     <link rel="stylesheet" href="estilos/style.css">
-    <link rel="stylesheet" href="estilos/grande.css" media="screen and (min-width: 800px)">
+    <link rel="stylesheet" href="estilos/media.css" media="screen and (min-width: 768px) and (max-width: 1000px)">
+    <link rel="stylesheet" href="estilos/grande.css" media="screen and (min-width: 1001px)">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&" />
     <link rel="shortcut icon" href="favicon.svg" type="image/x-icon">
     <script src="https://kit.fontawesome.com/09a22e1422.js" crossorigin="anonymous"></script>
-    
 </head>
-<body class="escuro">
-    <header> 
+<body>
+    <header> <!-- HEADER -->
         <nav id="menu">
-            <a href="#video" class="link"><span class="material-symbols-outlined">home</span></a>
-            <a href="#skill" class="link"><span class="material-symbols-outlined">neurology</span></a>
-            <a href="#formacao" class="link"><span class="material-symbols-outlined">school</span></a>
+            <a href="#perfil" class="link"><span class="material-symbols-outlined">home</span></a>
+            <a href="#apresentacao" class="link"><span class="material-symbols-outlined">Account_Box</span></a>
+            <a href="#skills" class="link"><span class="material-symbols-outlined">neurology</span></a>
             <a href="#projetos" class="link"><span class="material-symbols-outlined">newsstand</span></a>
             <a href="#" class="link" id="botao-tema"><span class="material-symbols-outlined">mode_night</span></a>       
-            
         </nav>
-    </header> 
-    <main>
+    </header>
+
+    <main> <!-- MAIN -->
+        <!-- PERFIL -->
         <section id="perfil">
-            <img src="imagens/guanabara-perfil.jpg" alt="">
-            <h1>Gustavo Guanabara</h1>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia corrupti commodi assumenda quam maiores nobis optio, fugiat voluptate debitis, asperiores minima quasi dolore autem ab consequuntur molestias, in doloremque tempora nemo. Non laudantium repellendus ab distinctio temporibus dicta quam nihil, nisi minima, quas culpa. Inventore fuga minus voluptas consequuntur provident. 
-            </p>
+            <img src="imagens/eu.jpg" alt="">
+            <h1>Mateus Félix</h1>
+            <p>Oi! Meu nome é Mateus e acabei de terminar o curso de HTML e CSS do curso em video, fiz esse portifólio para botar tudo em pratica o que aprendi no curso. Esteticamente, é igual ao projeto final do curso mas tomei algumas liberdades criativas na coloração do site e adicionei uma media query para telas médias. Apesar de possuir um JavaScript de rolagem e de modo escuro ainda não entendo muito de JavaScript mas irei seguir aprendendo.</p>
         </section>
-        <section id="video">
+        <!-- APRESENTAÇÃO -->
+
+        <section id="apresentacao">
             <h1><i class="fa-solid fa-handshake"></i> Deixe-me apresentar</h1>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/qVbDYgo7WO4?si=GzAAbEuvOGhOhhv8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <p>Olá! Sou Mateus e estou no início da minha jornada para virar um desenvolvedor Front-End, apaixonado por tecnologia e pelo desenvolvimento web. Atualmente, meus conhecimentos estão voltados para HTML e CSS, ferramentas que utilizo para criar páginas, explorar layouts e transformar ideias em interfaces.</p>
+            <p>Sei que ainda tenho muito a aprender, mas encaro isso como uma oportunidade de evolução. Busco aprimorar minhas habilidades diariamente, estudar novas tecnologias e desenvolver projetos que me permitam colocar meus conhecimentos em prática. Como este aqui.</p>
+            <p>Meu objetivo é continuar evoluindo como desenvolvedor, expandindo meus conhecimentos e construindo experiências cada vez melhores para a web. Afinal, todo grande projeto começa com os primeiros passos.</p>
             <nav id="redes">  
                 <a href="https://www.linkedin.com/in/mateus-f%C3%A9lix-786770418/" id="linkedin" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
                 <a href="https://www.instagram.com/renatojgta37/" id="instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
                 <a href="https://github.com/mateusfelix56" id="github" target="_blank"><i class="fa-brands fa-github"></i></i></a>
             </nav>
         </section>
-        <section id="skill">
+        <!-- SKILLS -->
+
+        <section id="skills">
             <h1><span class="material-symbols-outlined">neurology</span> Minhas skills</h1>
-            <div class="habilidades"> <!-- DIV.HABILIDADES -->
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-code"></i> HTML5</h2>
-                    </span>
-                    <span class="porcent">
-                        90%
-                    </span>
+
+            <div id="hard-skills">
+                <div class="habilidade">
+                    <p class="nome"><i class="fa-solid fa-code"></i> HTML</p>
+                    <p class="numero">85%</p>
                 </div>
                 <div class="barra">
-                    <div class="progresso" style="width: 90%;">
-                    </div>
+                    <div class="porcentagem" style="width: 85%;"></div>
                 </div>
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-code"></i> CSS3</h2>
-                    </span>
-                    <span class="porcent">
-                        80%
-                    </span>
+                <div class="habilidade">
+                    <p class="nome"><i class="fa-solid fa-code"></i> CSS</p>
+                    <p class="numero">80%</p>
                 </div>
                 <div class="barra">
-                    <div class="progresso" style="width: 80%;">
-                    </div>
-                </div> <!-- fim da div.info -->
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-code"></i> JavaScript</h2>
-                    </span>
-                    <span class="porcent">
-                        10%
-                    </span>
+                    <div class="porcentagem" style="width: 80%;"></div>
+                </div>
+                <div class="habilidade">
+                    <p class="nome"><i class="fa-solid fa-code"></i> JavaScript</p>
+                    <p class="numero">10%</p>
                 </div>
                 <div class="barra">
-                    <div class="progresso" style="width: 10%;">
-                    </div> <!-- fim da div.info -->
-                </div>
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-code"></i> PHP</h2>
-                    </span>
-                    <span class="porcent">
-                        15%
-                    </span>
-                </div>
-                <div class="barra">
-                    <div class="progresso" style="width: 15%;">
-                    </div> <!-- fim da div.info -->
+                    <div class="porcentagem" style="width: 10%;"></div>
                 </div>
             </div>
-            <div class="habilidades"> <!-- DIV.HABILIDADES -->
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-person-rays"></i> Comunicação</h2>
-                    </span>
-                    <span class="porcent">
-                        80%
-                    </span>
+        
+            <div id="soft-skills">
+                <div class="habilidade">
+                    <p class="nome"><i class="fa-solid fa-person-rays"></i> Comunicação</p>
+                    <p class="numero">80%</p>
                 </div>
                 <div class="barra">
-                    <div class="progresso" style="width: 80%;">
-                    </div> <!-- fim da div.info -->
+                    <div class="porcentagem" style="width: 80%;"></div>
                 </div>
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-person-rays"></i> Trabalho em equipe</h2>
-                    </span>
-                    <span class="porcent">
-                        90%
-                    </span>
+                <div class="habilidade">
+                    <p class="nome"><i class="fa-solid fa-person-rays"></i> Trabalho em equipe</p>
+                    <p class="numero">90%</p>
                 </div>
                 <div class="barra">
-                    <div class="progresso" style="width: 90%;">
-                    </div> <!-- fim da div.info -->
+                    <div class="porcentagem" style="width: 90%;"></div>
                 </div>
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-person-rays"></i> Adaptabilidade</h2>
-                    </span>
-                    <span class="porcent">
-                        80%
-                    </span>
+                <div class="habilidade">
+                    <p class="nome"><i class="fa-solid fa-person-rays"></i> Adaptabilidade</p>
+                    <p class="numero">85%</p>
                 </div>
                 <div class="barra">
-                    <div class="progresso" style="width: 80%;">
-                    </div> <!-- fim da div.info -->
-                </div>
-                <div class="info">
-                    <span class="nome">
-                        <h2><i class="fa-solid fa-person-rays"></i> Liderança</h2>
-                    </span>
-                    <span class="porcent">
-                        70%
-                    </span>
-                </div>
-                <div class="barra">
-                    <div class="progresso" style="width: 70%;">
-                    </div> <!-- fim da div.info -->
+                    <div class="porcentagem" style="width: 85%;"></div>
                 </div>
             </div>
         </section>
-        <section id="formacao"> <!-- FORMAÇÃO -->
-            <h1><span class="material-symbols-outlined">school</span> Formação</h1>
-            <article>
-                <p><strong>2021 - 2024</strong></p>
-                <h2>Centro de Inteligência Artificial</h2>
-                <p>Tecnicas para Aplicação de IA</p>
-            </article>
-            <article>
-                <p><strong>2009 - 2010</strong></p>
-                <h2>Fundação para Ensino a Distância</h2>
-                <p>Especialização para Produção em Ambientes EAD</p>
-            </article>
-            <article>
-                <p><strong>2001 - 2003</strong></p>
-                <h2>Laboratório de Docência Superior</h2>
-                <p>Docência para Ensino Superior Profissional</p>
-            </article>
-            <article>
-                <p><strong>1998 - 2000</strong></p>
-                <h2>Centro de Graduação para Professores</h2>
-                <p>Licenciatura em Informática</p>
-            </article>
-            <article>
-                <p><strong>1995 - 2000</strong></p>
-                <h2>Instituto Superior de Tecnologia</h2>
-                <p>Bacharelado em ciência da Computação</p>
-            </article>
-            <article>
-                <p><strong>1991 - 1994</strong></p>
-                <h2>Escola Técnica Carioca</h2>
-                <p>Técnico em Informática</p>
-            </article>
-        </section>
-        <section id="projetos"> <!-- PROJETOS -->
+        <!-- PROJETOS -->
+
+        <section id="projetos">
             <h1><span class="material-symbols-outlined">newsstand</span> Projetos</h1>
-            <article>
-                
-                <div class="informacao">
+            <article>         
+                <div class="texto">
                     <p>2025</p>
-                    <h2>Projeto Album de Fotos</h2>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus expedita animi quis, soluta ratione, dolorum voluptatum id quidem excepturi minima ut magni sapiente dolorem inventore cupiditate qui optio, rem odit.</p>
-                    <details>
-                        <summary>Saiba mais</summary>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia nihil delectus ut, sit ad adipisci. Dolores exercitationem deserunt voluptate a recusandae maiores sit quod accusantium nemo inventore voluptatem quam in architecto nihil, modi molestiae porro asperiores debitis nisi odit officia dolore. Facere, ipsa. Ipsa dolorem incidunt corporis molestiae ducimus hic!</p>
-                    </details>
-                </div>
-                <img src="imagens/projeto-06-album.jpg" alt="">
-            </article>
-            <article>
-                
-                <div class="informacao">
-                    <p>2024</p>
                     <h2>Projeto Login</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere dolore vel harum perspiciatis beatae magnam animi veritatis officiis autem illum pariatur distinctio voluptatum ab, nulla deserunt cum expedita molestias atque?</p>
-                    <details>
-                        <summary>Saiba mais</summary>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia nihil delectus ut, sit ad adipisci. Dolores exercitationem deserunt voluptate a recusandae maiores sit quod accusantium nemo inventore voluptatem quam in architecto nihil, modi molestiae porro asperiores debitis nisi odit officia dolore. Facere, ipsa. Ipsa dolorem incidunt corporis molestiae ducimus hic!</p>
-                    </details>
+                    <p>É uma tela de login. Utilizei media queries para responsividade e iframe para o login. Não coloque emails e senhas reais apesar dos dados não serem armazenados. O botão de "enviar" e "esqueci minha senha", não possuem nenhuma funcionalidade. Esse projeto me ensinou sobre formularios e media queries.</p>                  
                 </div>
-                <img src="imagens/projeto-05-login.jpg" alt="">
-            </article>
-            <article>
-                
-                <div class="informacao">
-                    <p>2024</p>
-                    <h2>Projeto Redes Sociais</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque repudiandae omnis laboriosam eum, qui esse voluptatem alias eligendi accusantium, atque dolor officia possimus fugiat recusandae accusamus sit earum ipsam minus?</p>
-                    <details>
-                        <summary>Saiba mais</summary>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia nihil delectus ut, sit ad adipisci. Dolores exercitationem deserunt voluptate a recusandae maiores sit quod accusantium nemo inventore voluptatem quam in architecto nihil, modi molestiae porro asperiores debitis nisi odit officia dolore. Facere, ipsa. Ipsa dolorem incidunt corporis molestiae ducimus hic!</p>
-                    </details>
+                <div class="imagem">
+                    <img src="imagens/projeto-05-login.jpg" alt="">
                 </div>
-                <img src="imagens/projeto-04-links.jpg" alt="">
             </article>
+
             <article>
-                
-                <div class="informacao">
-                    <p>2023</p>
+                <div class="texto">
+                    <p>2025</p>
                     <h2>Projeto Android</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque repudiandae omnis laboriosam eum, qui esse voluptatem alias eligendi accusantium, atque dolor officia possimus fugiat recusandae accusamus sit earum ipsam minus?</p>
-                    <details>
-                        <summary>Saiba mais</summary>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia nihil delectus ut, sit ad adipisci. Dolores exercitationem deserunt voluptate a recusandae maiores sit quod accusantium nemo inventore voluptatem quam in architecto nihil, modi molestiae porro asperiores debitis nisi odit officia dolore. Facere, ipsa. Ipsa dolorem incidunt corporis molestiae ducimus hic!</p>
-                    </details>
+                    <p>Foi o meu primeiro projeto, é um site de notícias e ainda não sabia sobre média queries então a responsividade foi feito com um pouco de improviso. Os links não levam para lugar nenhum com exceção do link da Irina blok. Esse projeto fixou meu conhecimento de box-model e me deu uma introdução à responsividade.</p>   
                 </div>
-                <img src="imagens/projeto-03-android.jpg" alt="">
+                <div class="imagem">
+                    <img src="imagens/projeto-03-android.jpg" alt="">
+                </div>
             </article>
-            <article>
-                
-                <div class="informacao">
-                    <p>2023</p>
-                    <h2>Projeto Cordel</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque repudiandae omnis laboriosam eum, qui esse voluptatem alias eligendi accusantium, atque dolor officia possimus fugiat recusandae accusamus sit earum ipsam minus?</p>
-                    <details>
-                        <summary>Saiba mais</summary>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia nihil delectus ut, sit ad adipisci. Dolores exercitationem deserunt voluptate a recusandae maiores sit quod accusantium nemo inventore voluptatem quam in architecto nihil, modi molestiae porro asperiores debitis nisi odit officia dolore. Facere, ipsa. Ipsa dolorem incidunt corporis molestiae ducimus hic!</p>
-                    </details>
+
+            <article>               
+                <div class="texto">
+                    <p>2025</p>
+                    <h2>Projeto Redes Sociais</h2>
+                    <p>É uma simulação de um celular, voce clica em alguma rede social no canto superior direito e ele muda o que aparece na tela do celular. O que aparece na tela do celular não é a rede social em sí, é uma imagem, então não da para clicar em nada. Aprendi a usar iframes com esse projeto</p>   
                 </div>
-                <img src="imagens/projeto-02-cordel.jpg" alt="">
+                <div class="imagem">
+                    <img src="imagens/projeto-04-links.jpg" alt="">
+                </div>
+            </article>
+
+            <article>
+                <div class="texto">
+                    <p>2025</p>
+                    <h2>Projeto Cordel</h2>
+                    <p>Um site simples, utilizei fontes importadas para os paragrafos e imagens com efeito parallax, contém um cordel feito por Milton Duarte. Foi meu segundo projeto, feito logo após o projeto android. Aprendi a usar fontes importadas e usar imagens com efeito parallax</p>   
+                </div>
+                <div class="imagem">
+                    <img src="imagens/projeto-02-cordel.jpg" alt="" >
+                </div>
             </article>
         </section>
+        
     </main>
-    <footer>Portifólio desenvolvido por <strong>Mateus Félix</strong> em 2025</footer>
+
+    <footer> <!-- FOOTER -->
+        <p>Portifólio desenvolvido por <strong>Mateus Félix</strong> 2025</p>
+    </footer>
     <script src="scripts/script.js"></script>
 </body>
 </html>
