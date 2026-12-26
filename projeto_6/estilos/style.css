@@ -76,6 +76,7 @@ main section h1{
 }
 main section h2{
   color: var(--texto-principal);
+  margin-bottom: 5px;
 }
 main section p{
   color: var(--texto-principal);
