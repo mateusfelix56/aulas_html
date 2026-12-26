@@ -40,4 +40,5 @@ section#projetos article div.texto{
 }
 section#projetos article div.imagem{
     width: 30%;
+    margin-bottom: 0;
 }

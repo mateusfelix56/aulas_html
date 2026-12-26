@@ -161,6 +161,9 @@ section#projetos article{
 section#projetos article:hover{
   border-left: 10px solid var(--detalhes);
 }
+section#projetos article div.imagem{
+  margin-bottom: 5px;
+}
 section#projetos article img{
   width: 100%;
   height: 100%;
